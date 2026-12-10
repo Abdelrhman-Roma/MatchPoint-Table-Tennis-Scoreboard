@@ -1,0 +1,31 @@
+
+:root {
+    --bg-primary: #101820;
+    --bg-secondary: #18232d;
+    --accent: #f4c542;
+    --text-primary: #ffffff;
+    --text-secondary: #aeb9c5;
+    --border: #2c3a46;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.highlight {
+    color: var(--accent);
+}

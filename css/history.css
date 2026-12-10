@@ -1,0 +1,262 @@
+
+/* ==================================
+   MATCH HISTORY PAGE
+================================== */
+
+.history-page {
+    min-height: 100vh;
+    padding: 40px 20px 60px;
+}
+
+.history-container {
+    max-width: 1050px;
+    margin: auto;
+}
+
+.history-header {
+    margin-bottom: 35px;
+}
+
+.history-title {
+    margin-top: 25px;
+}
+
+.history-title h1 {
+    font-size: clamp(38px, 6vw, 55px);
+    margin: 12px 0;
+}
+
+.history-title h1 span {
+    color: var(--accent);
+}
+
+.history-title p,
+.history-list-header p {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+/* STATISTICS */
+
+.history-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.history-stat-card {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    padding: 23px;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.history-stat-card span {
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+.history-stat-card strong {
+    font-size: 32px;
+    overflow-wrap: anywhere;
+}
+
+.history-stat-card:last-child strong {
+    color: var(--accent);
+    font-size: 22px;
+}
+
+/* MATCH LIST */
+
+.history-list-section {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 25px;
+}
+
+.history-list-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.history-list-header h2 {
+    font-size: 21px;
+    margin-bottom: 7px;
+}
+
+.clear-history-btn {
+    background: transparent;
+    color: #ff7777;
+    border: 1px solid #ff777755;
+    padding: 10px 14px;
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+.clear-history-btn:hover {
+    background: #ff77771a;
+}
+
+.history-search {
+    width: 100%;
+    padding: 14px;
+    background: var(--bg-primary);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    color: white;
+    outline: none;
+    margin-bottom: 20px;
+}
+
+.history-search:focus {
+    border-color: var(--accent);
+}
+
+/* MATCH CARD */
+
+.history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.history-match-card {
+    background: var(--bg-primary);
+    border: 1px solid var(--border);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.history-match-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.history-match-top h3 {
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+.completed-label {
+    color: #45d58a;
+    font-size: 10px;
+    font-weight: bold;
+    background: #45d58a18;
+    padding: 7px 10px;
+    border-radius: 30px;
+    white-space: nowrap;
+}
+
+.history-match-result {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.history-match-score {
+    color: var(--accent);
+    font-size: 32px;
+    font-weight: 900;
+    font-variant-numeric: tabular-nums;
+}
+
+.history-match-info {
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.history-match-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 15px;
+}
+
+.delete-match-btn {
+    background: transparent;
+    border: none;
+    color: #ff7777;
+    cursor: pointer;
+    padding: 7px;
+    font-size: 12px;
+}
+
+.delete-match-btn:hover {
+    text-decoration: underline;
+}
+
+/* EMPTY STATE */
+
+.empty-history {
+    text-align: center;
+    padding: 45px 15px;
+}
+
+.empty-history.hidden {
+    display: none;
+}
+
+.empty-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.empty-history h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.empty-history p {
+    color: var(--text-secondary);
+    line-height: 1.7;
+    max-width: 350px;
+    margin: auto auto 22px;
+}
+
+.empty-history .btn-primary {
+    padding: 13px 20px;
+    border-radius: 9px;
+    border: none;
+}
+
+@media (max-width: 650px) {
+
+    .history-stats {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .history-stat-card {
+        padding: 17px;
+    }
+
+    .history-stat-card strong {
+        font-size: 25px;
+    }
+
+    .history-list-section {
+        padding: 16px;
+    }
+
+    .history-list-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .history-match-card {
+        padding: 15px;
+    }
+
+}
